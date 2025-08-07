@@ -1,0 +1,10 @@
+.idea
+.vscode
+**/__pycache__/**
+poetry.lock
+pyproject.toml
+.venv
+.idea
+*_TEAMS.csv
+logs
+.DS_Store

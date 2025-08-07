@@ -1,0 +1,8 @@
+pandas>=2.2.3
+numpy>=2.2.3
+plottable>=0.1.5
+seaborn>=0.13.2
+pyyaml>=6.0.2
+scikit-learn>=1.6.1
+reportlab>=4.3.1
+mplsoccer>=1.4.0
